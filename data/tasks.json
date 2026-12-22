@@ -1,0 +1,22 @@
+[
+    {
+        "id": "1a262cde-0852-48b9-8dc6-b0255d817325",
+        "title": "Study pharmacology",
+        "date": "2026-12-19",
+        "start_time": "08:00",
+        "end_time": "10:00",
+        "category": "Education",
+        "description": "Revise cardiovascular drugs and antihypertensives",
+        "completed": true
+    },
+    {
+        "id": "c451aa1f-a2c1-4009-927b-ae61ce8f6055",
+        "title": "Complete programming assignment",
+        "date": "2026-12-19",
+        "start_time": "09:00",
+        "end_time": "11:00",
+        "category": "Education",
+        "description": "Work on MyDay project",
+        "completed": false
+    }
+]
